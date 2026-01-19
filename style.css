@@ -1,0 +1,138 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgian, serif;
+}
+
+body {
+  background-color: #6A452C;
+  min-height: 100vh;
+}
+
+/* ===== NAVBAR ===== */
+.navigation-bar {
+  position: sticky;
+  top: 0;
+  background-color: #AE794B;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.gotoladders {
+  color: #E3EED4;
+  font-size: 35px;
+  font-weight: bold;
+  background-color: #6A452C;
+  padding: max(8px, 1%);
+  border-radius: 6px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  margin-left: auto;
+}
+
+.nav-links a button {
+  padding: 10px 16px;
+  background-color: #6A452C;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nav-links a button:hover {
+  background-color: #976841;
+}
+
+/* ===== CONTENT ===== */
+.main-content {
+  text-align: center;
+  padding: 30px;
+}
+
+.welcome-message {
+  font-size: 42px;
+  color: #ffffff;
+}
+
+.popular,
+.recommended {
+  color: #ffffff;
+  margin: 20px 0;
+}
+
+.books {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.books div {
+  width: 180px;
+  height: 260px;
+  background-color: #a0632d;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Full page background */
+.auth-body {
+  background-image: url("https://wallpaperaccess.com/full/934072.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Auth box */
+.auth-container {
+  background-color: #AE794B;
+  padding: 40px;
+  border-radius: 8px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Inputs & selects */
+.auth-container input,
+.auth-container select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #6A452C;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Button hover */
+.auth-container button:hover {
+  background-color: #8B5A2B;
+}
